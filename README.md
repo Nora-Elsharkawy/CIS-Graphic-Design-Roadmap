@@ -7,15 +7,15 @@
 # GRAPHIC DESIGN ROADMAP
 ### 2026 — 2027
 
-**A creative path from learning the basics to building complete visual identities.**
+**A creative path through the forest of ideas — from design basics to complete visual identities.**
 
 <br>
 
-<a href="01-beginner.md"><img src="https://img.shields.io/badge/START_HERE-Beginner_Level-c69b72?style=for-the-badge&labelColor=24211e" alt="Start with Beginner Level"></a>
+<a href="01-beginner.md"><img src="https://img.shields.io/badge/START_HERE-Beginner_Level-789477?style=for-the-badge&labelColor=17251d" alt="Start with Beginner Level"></a>
 &nbsp;
-<a href="02-intermediate.md"><img src="https://img.shields.io/badge/LEVEL_UP-Intermediate_Level-e7c9a9?style=for-the-badge&labelColor=24211e" alt="Go to Intermediate Level"></a>
+<a href="02-intermediate.md"><img src="https://img.shields.io/badge/LEVEL_UP-Intermediate_Level-e6e8d8?style=for-the-badge&labelColor=17251d" alt="Go to Intermediate Level"></a>
 &nbsp;
-<a href="TRACKER.md"><img src="https://img.shields.io/badge/TRACK-My_Progress-9a7658?style=for-the-badge&labelColor=24211e" alt="Open Progress Tracker"></a>
+<a href="TRACKER.md"><img src="https://img.shields.io/badge/TRACK-My_Progress-526b50?style=for-the-badge&labelColor=17251d" alt="Open Progress Tracker"></a>
 
 <br><br>
 
@@ -37,7 +37,7 @@ Choose your level and start learning. Each level is organized into weekly topics
 
 ### 01 / BEGINNER
 
-<img src="https://img.shields.io/badge/10_WEEKS-Start_from_zero-c69b72?style=flat-square&labelColor=24211e" alt="10 weeks">
+<img src="https://img.shields.io/badge/10_WEEKS-Start_from_zero-789477?style=flat-square&labelColor=17251d" alt="10 weeks">
 
 </div>
 
@@ -62,7 +62,7 @@ Build your design foundation and get comfortable with the essential tools.
 
 ### 02 / INTERMEDIATE
 
-<img src="https://img.shields.io/badge/10_WEEKS-Take_it_further-e7c9a9?style=flat-square&labelColor=24211e" alt="10 weeks">
+<img src="https://img.shields.io/badge/10_WEEKS-Take_it_further-e6e8d8?style=flat-square&labelColor=17251d" alt="10 weeks">
 
 </div>
 
