@@ -96,17 +96,17 @@ These are the main tools used throughout the roadmap. Each one has a different r
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" width="72" height="72" alt="Adobe Photoshop logo">
+<img src="assets/photoshop.svg" width="72" height="72" alt="Adobe Photoshop logo">
 <br><strong>Adobe Photoshop</strong>
 <br><sub>Photo editing · Compositing · Digital artwork</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" width="72" height="72" alt="Adobe Illustrator logo">
+<img src="assets/illustrator.svg" width="72" height="72" alt="Adobe Illustrator logo">
 <br><strong>Adobe Illustrator</strong>
 <br><sub>Vector graphics · Icons · Logo design</sub>
 </td>
 <td align="center" width="33%">
-<img src="https://cdn.simpleicons.org/adobeindesign/FF3366" width="72" height="72" alt="Adobe InDesign logo">
+<img src="assets/indesign.svg" width="72" height="72" alt="Adobe InDesign logo">
 <br><strong>Adobe InDesign</strong>
 <br><sub>Editorial design · Layouts · Print documents</sub>
 </td>
