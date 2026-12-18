@@ -34,7 +34,7 @@ This level focuses on improving design decisions, creating realistic composites,
 ---
 
 ## Week 01 · Advanced Design Principles & Composition
-
+<img src="assets/photoshop.svg" height="54" alt="Adobe Photoshop">
 **Goal:** Strengthen visual decision-making and create more effective, professional layouts.
 
 **Topics**
@@ -58,7 +58,7 @@ Redesign an existing poster or social media design. Improve its composition and 
 ---
 
 ## Week 02 · Advanced Photo Manipulation
-
+<img src="assets/photoshop.svg" height="54" alt="Adobe Photoshop">
 **Goal:** Create realistic and seamless composites using multiple visual assets.
 
 **Topics**
@@ -81,7 +81,7 @@ Create a cinematic photo manipulation using at least **3–5 visual assets**. Ma
 ---
 
 ## Week 03 · Professional Photo Editing & Retouching
-
+<img src="assets/photoshop.svg" height="54" alt="Adobe Photoshop">
 **Goal:** Improve image quality through controlled, professional editing while keeping images natural.
 
 **Topics**
@@ -127,7 +127,7 @@ Professionally edit a portrait or product photo. Focus on cleanup, tonal control
 ---
 
 ## Week 05 · Advanced Vector Design & Illustration
-
+<img src="assets/illustrator.svg" height="54" alt="Adobe Illustrato">
 **Goal:** Create detailed, clean and consistent vector artwork.
 
 **Topics**
@@ -151,7 +151,7 @@ Create a detailed vector illustration or a coordinated set of **4–6 icons**.
 ---
 
 ## Week 06 · Professional Logo Design
-
+<img src="assets/illustrator.svg" height="54" alt="Adobe Illustrato">
 **Goal:** Develop a logo concept that fits a brand and works across different applications.
 
 **Topics**
@@ -200,7 +200,7 @@ Design **2 editorial pages** for a magazine or a topic of your choice. Use a cle
 ---
 
 ## Week 08 · Multi-page Design & Brand Guidelines
-
+<img src="assets/indesign.svg" height="54" alt="Adobe InDesign">
 **Goal:** Design organized multi-page documents and prepare them for professional digital or print use.
 
 **Topics**
