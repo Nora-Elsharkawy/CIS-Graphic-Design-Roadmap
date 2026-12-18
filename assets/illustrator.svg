@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
-<rect x="8" y="8" width="204" height="204" rx="34" fill="#171614"/>
-<rect x="13" y="13" width="194" height="194" rx="30" fill="none" stroke="#FF9A00" stroke-width="3"/>
-<text x="110" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="82" font-weight="bold" fill="#FF9A00">Ai</text>
-<path d="M34 166h152" stroke="#E87900" stroke-width="3" opacity=".9"/>
-<text x="110" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#e7c9a9">ILLUSTRATOR</text>
-</svg>
